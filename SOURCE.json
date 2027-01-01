@@ -1,11 +1,15 @@
 {
   "repository": "WillieCubed/repository-tooling",
   "ref": null,
-  "commit": "1ace0e8a98fe1a395ce9a79a0665c24ed69f2020",
+  "commit": "add5dc0e5eeb1dcfe3f2667e98ce46bceaabd72c",
   "files": {
-    ".github/ISSUE_TEMPLATE/bug.yml": "640865f0fc20f6dbc5335db7a9a3a4b0d0e471829ff5da46c0f785497624ba36",
-    ".github/ISSUE_TEMPLATE/feature.yml": "b9510f2223104a4f420a3bd52d212512f5613c65ee4cf1efdc83a8fffa1149f8",
-    ".github/ISSUE_TEMPLATE/config.yml": "8b09e7df09fc7534371988062769ee427af2954a02c04c763e8a8005be0f2be4",
-    ".github/pull_request_template.md": "45eb961b3d4ec77f7d1db6e6cf4d9bf246d6dc56b084a81db238934f8af066de"
+    ".github/ISSUE_TEMPLATE/bug.yml": "6c4ede84c0065a3b40be0c3c0d5b39eb43193b8c1608ca1891c7cd036ed1f143",
+    ".github/ISSUE_TEMPLATE/proposal.yml": "0a7d8acaabfefb5237dd5b626789b0eeda6bd8e161562d899ed73ec9ace561c3",
+    ".github/ISSUE_TEMPLATE/config.yml": "8a57829afb83ce3b997e04889b3424cd5e054b149c8ff798042445ff7e9553e1",
+    ".github/pull_request_template.md": "2ab7cc91a667224b294d69280a0661d821d23b742a5dad3c5b134cab1714ddde",
+    "CODE_OF_CONDUCT.md": "060036e15271cdd2d0e06f6cd90f40cb718a7014a0699f3bf41c47a8cdc3c6d2",
+    "CONTRIBUTING.md": "016ae63339989346542d26f3ec2712ef498dfdd40393d3294abdab58f9ce1e65",
+    "SECURITY.md": "d2954371fcdfe1e9e09e0bab3f8b840030da1960a4665824a5490ecefee96558",
+    "SUPPORT.md": "d068871bb9902799517c069cda24d003c8d4a689fe00e1e08cf9ba3eb0868b82"
   }
 }
